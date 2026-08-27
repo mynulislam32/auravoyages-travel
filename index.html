@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura Voyages | সেরা ভ্রমণ অভিজ্ঞতা ও ট্যুর প্যাকেজ</title>
+  <meta name="description" content="Aura Voyages - বাংলাদেশ এবং দক্ষিণ-পূর্ব এশিয়ার (থাইল্যান্ড, বালি, মালদ্বীপ, ভিয়েতনাম, সাজেক, কক্সবাজার) প্রিমিয়াম ট্রাভেল প্যাকেজ এবং নির্ভরযোগ্য ট্রাভেল পার্টনার।">
+  
+  <!-- Google Fonts: Hind Siliguri (Bengali) + Plus Jakarta Sans + Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Canvas Confetti -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            aura: {
+              50: '#f0fdfa',
+              100: '#ccfbf1',
+              200: '#99f6e4',
+              300: '#5eead4',
+              400: '#2dd4bf',
+              500: '#14b8a6',
+              600: '#0d9488',
+              700: '#0f766e',
+              800: '#115e59',
+              900: '#134e4a',
+              gold: '#f59e0b',
+              dark: '#0a1118',
+              card: '#101c26'
+            }
+          },
+          fontFamily: {
+            bangla: ['"Hind Siliguri"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', '"Hind Siliguri"', 'sans-serif'],
+            heading: ['"Space Grotesk"', '"Hind Siliguri"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif;
+    }
+    .glass-nav {
+      background: rgba(10, 17, 24, 0.85);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .glass-card {
+      background: rgba(16, 28, 38, 0.75);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .glass-card:hover {
+      border-color: rgba(45, 212, 191, 0.4);
+      box-shadow: 0 12px 30px -10px rgba(20, 184, 166, 0.25);
+    }
+    .hero-gradient {
+      background: linear-gradient(180deg, rgba(10, 17, 24, 0.6) 0%, rgba(10, 17, 24, 0.95) 100%),
+                  url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=2000&q=80') center/cover no-repeat;
+    }
+  </style>
+</head>
+<body class="bg-aura-dark text-slate-100 antialiased overflow-x-hidden selection:bg-aura-500 selection:text-white">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-gradient-to-r from-aura-900 via-aura-800 to-aura-900 text-xs py-2 px-4 text-center border-b border-aura-500/20 text-slate-200">
+    <div class="max-w-7xl mx-auto flex items-center justify-center gap-2 flex-wrap">
+      <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-aura-500/20 text-aura-300 font-semibold text-[11px] border border-aura-500/30">
+        🔥 স্পেশাল অফার
+      </span>
+      <span>ঈদ ও ভ্যাকেশন স্পেশাল: সাজেক, বালি এবং থাইল্যান্ড প্যাকেজে বুকিংয়ে ১৫% পর্যন্ত বিশেষ ছাড়!</span>
+      <a href="#packages" class="font-bold text-aura-300 underline ml-1 hover:text-white">প্যাকেজ দেখুন</a>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="sticky top-0 z-40 w-full glass-nav">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-3 group">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-aura-400 via-aura-600 to-teal-800 p-[1px] shadow-lg shadow-aura-500/20 group-hover:scale-105 transition-transform">
+            <div class="w-full h-full bg-aura-dark rounded-2xl flex items-center justify-center">
+              <i data-lucide="compass" class="w-6 h-6 text-aura-400 group-hover:rotate-45 transition-transform duration-500"></i>
+            </div>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-heading font-extrabold text-2xl tracking-tight text-white flex items-center gap-1">
+              Aura<span class="text-aura-400">Voyages</span>
+            </span>
+            <span class="text-[10px] tracking-widest text-slate-400 uppercase -mt-1 font-semibold">Travel & Tours</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+          <a href="#destinations" class="hover:text-aura-400 transition-colors">গন্তব্যসমূহ</a>
+          <a href="#packages" class="hover:text-aura-400 transition-colors">ট্যুর প্যাকেজ</a>
+          <a href="#why-us" class="hover:text-aura-400 transition-colors">আমাদের বিশেষত্ব</a>
+          <a href="#itineraries" class="hover:text-aura-400 transition-colors">ডিটেইলড আইটিনারারি</a>
+          <a href="#reviews" class="hover:text-aura-400 transition-colors">রিভিউ</a>
+          <a href="#faq" class="hover:text-aura-400 transition-colors">জিজ্ঞাসা (FAQ)</a>
+        </nav>
+
+        <!-- CTA Action Buttons -->
+        <div class="hidden md:flex items-center gap-4">
+          <a href="https://t.me/AuraVoyagesBot" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold text-aura-300 bg-white/5 border border-white/10 hover:bg-white/10 transition-all">
+            <i data-lucide="send" class="w-4 h-4 text-cyan-400"></i>
+            <span>Telegram Support</span>
+          </a>
+          <a href="#booking" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs text-white bg-gradient-to-r from-aura-600 to-teal-600 hover:from-aura-500 hover:to-teal-500 shadow-lg shadow-aura-600/30 transition-all transform hover:-translate-y-0.5">
+            <span>বুকিং কনফার্ম করুন</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button onclick="toggleMobileMenu()" class="md:hidden p-2 rounded-lg bg-white/5 border border-white/10 text-slate-300" aria-label="Toggle menu">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden md:hidden border-b border-white/10 bg-aura-dark/95 backdrop-blur-xl px-4 pt-3 pb-6 space-y-3">
+      <a href="#destinations" onclick="toggleMobileMenu()" class="block py-2 text-slate-200 font-medium">গন্তব্যসমূহ</a>
+      <a href="#packages" onclick="toggleMobileMenu()" class="block py-2 text-slate-200 font-medium">ট্যুর প্যাকেজ</a>
+      <a href="#why-us" onclick="toggleMobileMenu()" class="block py-2 text-slate-200 font-medium">আমাদের বিশেষত্ব</a>
+      <a href="#itineraries" onclick="toggleMobileMenu()" class="block py-2 text-slate-200 font-medium">ডিটেইলড আইটিনারারি</a>
+      <a href="#reviews" onclick="toggleMobileMenu()" class="block py-2 text-slate-200 font-medium">রিভিউ</a>
+      <div class="pt-3 border-t border-white/10 flex flex-col gap-2">
+        <a href="#booking" onclick="toggleMobileMenu()" class="w-full text-center py-2.5 rounded-xl bg-aura-600 text-white font-bold text-sm">
+          বুকিং ফর্ম পূরণ করুন
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION WITH QUICK SEARCH WIDGET -->
+    <section class="relative min-h-[90vh] flex items-center justify-center pt-16 pb-24 hero-gradient">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+        
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/15 text-xs font-semibold text-aura-300 mb-6">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5 text-aura-gold"></i>
+          <span>বাংলাদেশ ও দক্ষিণ-পূর্ব এশিয়ার বিশ্বস্ত ট্রাভেল পার্টনার</span>
+        </div>
+
+        <h1 class="font-heading text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white max-w-5xl mx-auto leading-[1.15] mb-6">
+          আপনার স্বপ্নের ভ্রমণকে রূপ দিন <span class="text-transparent bg-clip-text bg-gradient-to-r from-aura-300 via-teal-200 to-cyan-400">অবিস্মরণীয় স্মৃতিতে</span>
+        </h1>
+
+        <p class="text-base sm:text-xl text-slate-300 max-w-3xl mx-auto mb-12 font-normal leading-relaxed">
+          সাজেক ভ্যালির মেঘের রাজ্য থেকে বালির শান্ত সমুদ্র সৈকত কিংবা ব্যাংককের রাজকীয় রূপ — Aura Voyages দিচ্ছে প্রিমিয়াম হোটেল, এয়ার টিকিট ও কাস্টমাইজড ট্যুর প্যাকেজ সেরা মূল্যে।
+        </p>
+
+        <!-- Interactive Search Bar Widget -->
+        <div class="max-w-5xl mx-auto glass-card p-4 sm:p-6 rounded-3xl border border-white/15 shadow-2xl">
+          <form onsubmit="handleQuickSearch(event)" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-left">
+            
+            <!-- Destination Select -->
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 mb-1.5 flex items-center gap-1.5">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-aura-400"></i> গন্তব্য নির্বাচন করুন
+              </label>
+              <select id="searchDestination" class="w-full px-3.5 py-3 rounded-xl bg-slate-900/80 border border-white/10 text-white text-sm focus:outline-none focus:border-aura-400">
+                <option value="all">সব গন্তব্য (All)</option>
+                <optgroup label="🇧🇩 বাংলাদেশ লোকাল">
+                  <option value="sajek">সাজেক ভ্যালি (মেঘের রাজ্য)</option>
+                  <option value="coxsbazar">কক্সবাজার (বিশ্বের দীর্ঘতম সৈকত)</option>
+                  <option value="sreemangal">শ্রীমঙ্গল (চা কন্যার দেশে)</option>
+                  <option value="saintmartin">সেন্টমার্টিন দ্বীপ</option>
+                </optgroup>
+                <optgroup label="🌏 দক্ষিণ-পূর্ব এশিয়া">
+                  <option value="thailand">থাইল্যান্ড (ব্যাংকক ও পাতায়া)</option>
+                  <option value="bali">বালি, ইন্দোনেশিয়া</option>
+                  <option value="maldives">মালদ্বীপ (প্রাইভেট রিসোর্ট)</option>
+                  <option value="vietnam">ভিয়েতনাম (দা নাং ও হ্যানয়)</option>
+                  <option value="malaysia">মালয়েশিয়া ও সিঙ্গাপুর</option>
+                </optgroup>
+              </select>
+            </div>
+
+            <!-- Travel Date -->
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 mb-1.5 flex items-center gap-1.5">
+                <i data-lucide="calendar" class="w-3.5 h-3.5 text-aura-400"></i> ভ্রমণের সম্ভাব্য তারিখ
+              </label>
+              <input type="date" id="searchDate" class="w-full px-3.5 py-3 rounded-xl bg-slate-900/80 border border-white/10 text-white text-sm focus:outline-none focus:border-aura-400">
+            </div>
+
+            <!-- Tour Type -->
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 mb-1.5 flex items-center gap-1.5">
+                <i data-lucide="users" class="w-3.5 h-3.5 text-aura-400"></i> ভ্রমণের ধরন / ক্যাটাগরি
+              </label>
+              <select id="searchType" class="w-full px-3.5 py-3 rounded-xl bg-slate-900/80 border border-white/10 text-white text-sm focus:outline-none focus:border-aura-400">
+                <option value="couple">কাপল / হানিমুন প্যাকেজ</option>
+                <option value="family">ফ্যামিলি রিল্যাক্সেশন ট্যুর</option>
+                <option value="group">গ্রুপ / ফ্রেন্ডস অ্যাডভেঞ্চার</option>
+                <option value="corporate">কর্পোরেট ইভেন্ট ও রিট্রিট</option>
+              </select>
+            </div>
+
+            <!-- Search Button -->
+            <div class="flex items-end">
+              <button type="submit" class="w-full py-3.5 px-4 rounded-xl font-bold text-sm text-white bg-gradient-to-r from-aura-500 to-teal-600 hover:from-aura-400 hover:to-teal-500 shadow-lg shadow-aura-500/30 transition-all flex items-center justify-center gap-2">
+                <i data-lucide="search" class="w-4 h-4"></i>
+                <span>প্যাকেজ খুঁজুন</span>
+              </button>
+            </div>
+
+          </form>
+        </div>
+
+        <!-- Trust Stats Badges -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto mt-12">
+          <div class="glass-card p-4 rounded-2xl text-center">
+            <div class="text-2xl sm:text-3xl font-extrabold text-white font-heading">১২,৫০০+</div>
+            <div class="text-xs text-slate-400 mt-0.5">সন্তুষ্ট পর্যটক</div>
+          </div>
+          <div class="glass-card p-4 rounded-2xl text-center">
+            <div class="text-2xl sm:text-3xl font-extrabold text-aura-400 font-heading">৫০+</div>
+            <div class="text-xs text-slate-400 mt-0.5">এক্সক্লুসিভ ট্যুর রুট</div>
+          </div>
+          <div class="glass-card p-4 rounded-2xl text-center">
+            <div class="text-2xl sm:text-3xl font-extrabold text-white font-heading">১০০%</div>
+            <div class="text-xs text-slate-400 mt-0.5">ভিসা ও সাপোর্ট অ্যাসিস্ট্যান্স</div>
+          </div>
+          <div class="glass-card p-4 rounded-2xl text-center">
+            <div class="text-2xl sm:text-3xl font-extrabold text-aura-gold font-heading">৪.৯ ★</div>
+            <div class="text-xs text-slate-400 mt-0.5">কাস্টমার রেটিং</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- DESTINATION HIGHLIGHTS -->
+    <section id="destinations" class="py-20 relative bg-aura-card/30">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <span class="text-xs font-semibold text-aura-400 tracking-wider uppercase bg-aura-500/10 px-3 py-1 rounded-full border border-aura-500/20">
+            জনপ্রিয় আকর্ষণীয় গন্তব্য
+          </span>
+          <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-white mt-3 mb-3">
+            যেখানে যেতে ভালোবাসেন আমাদের ভ্রমণপিপাসুরা
+          </h2>
+          <p class="text-slate-300 text-sm sm:text-base">
+            বাংলাদেশ থেকে দক্ষিণ-পূর্ব এশিয়ার সবচেয়ে মোহনীয় স্থানগুলো এক্সপ্লোর করুন নিরাপদ ও আরামদায়ক ব্যবস্থাপনায়।
+          </p>
+        </div>
+
+        <!-- Destination Cards Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          
+          <!-- Sajek Valley -->
+          <div class="group relative rounded-3xl overflow-hidden glass-card h-80 cursor-pointer">
+            <img src="https://images.unsplash.com/photo-1628084666060-705b76cf5095?auto=format&fit=crop&w=600&q=80" alt="সাজেক ভ্যালি" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+            <div class="absolute inset-0 bg-gradient-to-t from-aura-dark via-aura-dark/40 to-transparent"></div>
+            <div class="absolute bottom-0 p-6">
+              <span class="text-[11px] font-semibold text-aura-300 bg-aura-900/80 px-2.5 py-0.5 rounded-md border border-aura-400/30">মেঘের রাজ্য</span>
+              <h3 class="text-xl font-bold text-white mt-1">সাজেক ভ্যালি</h3>
+              <p class="text-xs text-slate-300 mt-1">কংলাক পাহাড়, হেলিপ্যাড, রুইলুই পাড়া ও মেঘের মায়াবী খেলা।</p>
+            </div>
+          </div>
+
+          <!-- Bali, Indonesia -->
+          <div class="group relative rounded-3xl overflow-hidden glass-card h-80 cursor-pointer">
+            <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=600&q=80" alt="বালি, ইন্দোনেশিয়া" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+            <div class="absolute inset-0 bg-gradient-to-t from-aura-dark via-aura-dark/40 to-transparent"></div>
+            <div class="absolute bottom-0 p-6">
+              <span class="text-[11px] font-semibold text-aura-300 bg-aura-900/80 px-2.5 py-0.5 rounded-md border border-aura-400/30">রোমান্টিক প্যারাডাইস</span>
+              <h3 class="text-xl font-bold text-white mt-1">বালি ও নুসা পেনিদা</h3>
+              <p class="text-xs text-slate-300 mt-1">উবুদ সুইং, উলুওয়াতু টেম্পল, কেলিঙ্কিং বিচ ও প্রাইভেট পুল ভিলা।</p>
+            </div>
+          </div>
+
+          <!-- Thailand -->
+          <div class="group relative rounded-3xl overflow-hidden glass-card h-80 cursor-pointer">
+            <img src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&w=600&q=80" alt="থাইল্যান্ড" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+            <div class="absolute inset-0 bg-gradient-to-t from-aura-dark via-aura-dark/40 to-transparent"></div>
+            <div class="absolute bottom-0 p-6">
+              <span class="text-[11px] font-semibold text-aura-300 bg-aura-900/80 px-2.5 py-0.5 rounded-md border border-aura-400/30">লাইফস্টাইল ও সমুদ্র</span>
+              <h3 class="text-xl font-bold text-white mt-1">ব্যাংকক ও পাতায়া</h3>
+              <p class="text-xs text-slate-300 mt-1">কোরাল আইল্যান্ড স্পিডবোট, চাও প্রায়া ক্রুজ ও শপিং ফিয়েস্তা।</p>
+            </div>
+          </div>
+
+          <!-- Maldives -->
+          <div class="group relative rounded-3xl overflow-hidden glass-card h-80 cursor-pointer">
+            <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=600&q=80" alt="মালদ্বীপ" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+            <div class="absolute inset-0 bg-gradient-to-t from-aura-dark via-aura-dark/40 to-transparent"></div>
+            <div class="absolute bottom-0 p-6">
+              <span class="text-[11px] font-semibold text-aura-300 bg-aura-900/80 px-2.5 py-0.5 rounded-md border border-aura-400/30">লাক্সারি আইল্যান্ড</span>
+              <h3 class="text-xl font-bold text-white mt-1">মালদ্বীপ ওয়াটার ভিলা</h3>
+              <p class="text-xs text-slate-300 mt-1">ক্রিস্টাল ক্লিয়ার ব্লু ওয়াটার, ডলফিন ক্রুজ ও ক্যান্ডেললাইট ডিনার।</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TOUR PACKAGES WITH FILTER & PRICING TABLE -->
+    <section id="packages" class="py-24 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+          <div>
+            <span class="text-xs font-semibold text-aura-400 tracking-wider uppercase bg-aura-500/10 px-3 py-1 rounded-full border border-aura-500/20">
+              বেস্ট সেলিং প্যাকেজ
+            </span>
+            <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-white mt-2">
+              আকর্ষণীয় ট্যুর প্যাকেজ ও মূল্য তালিকা
+            </h2>
+          </div>
+          
+          <!-- Category Filter Tabs -->
+          <div class="flex items-center gap-2 bg-slate-900/80 p-1.5 rounded-2xl border border-white/10">
+            <button onclick="filterTours('all')" class="tour-tab active px-4 py-2 rounded-xl text-xs font-bold bg-aura-600 text-white transition-all">সকল প্যাকেজ</button>
+            <button onclick="filterTours('bd')" class="tour-tab px-4 py-2 rounded-xl text-xs font-semibold text-slate-300 hover:text-white transition-all">🇧🇩 বাংলাদেশ লোকাল</button>
+            <button onclick="filterTours('asia')" class="tour-tab px-4 py-2 rounded-xl text-xs font-semibold text-slate-300 hover:text-white transition-all">🌏 দক্ষিণ-পূর্ব এশিয়া</button>
+          </div>
+        </div>
+
+        <!-- Packages Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="toursContainer">
+          
+          <!-- Tour 1: Sajek Valley (BD) -->
+          <div class="tour-item bd glass-card rounded-3xl overflow-hidden flex flex-col justify-between group transition-all">
+            <div>
+              <div class="relative h-56 overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1628084666060-705b76cf5095?auto=format&fit=crop&w=600&q=80" alt="সাজেক মেঘের রাজ্য প্যাকেজ" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <div class="absolute top-4 left-4 bg-aura-900/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-aura-300 border border-aura-400/30">
+                  ৩ দিন / ২ রাত
+                </div>
+                <div class="absolute top-4 right-4 bg-red-500/90 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full">
+                  হট ডিল
+                </div>
+              </div>
+              <div class="p-6">
+                <div class="flex items-center justify-between text-xs text-slate-400 mb-2">
+                  <span class="flex items-center gap-1"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-aura-400"></i> সাজেক ও খাগড়াছড়ি</span>
+                  <span class="flex items-center gap-1 text-aura-gold"><i data-lucide="star" class="w-3.5 h-3.5 fill-aura-gold"></i> ৪.৯ (১২০+ রিভিউ)</span>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-2 group-hover:text-aura-300 transition-colors">
+                  সাজেক ভ্যালি প্রিমিয়াম মেঘ বিলাস প্যাকেজ
+                </h3>
+                <p class="text-slate-300 text-xs leading-relaxed mb-4">
+                  রিসোর্ট রুংরাং/মেঘ মাচাং স্টে, জিপ (চান্দের গাড়ি) সাইটসিয়িং, কংলাক পাহাড় ট্র্যাকিং এবং সকল ব্রেকফাস্ট-ডিনার অন্তর্ভুক্ত।
+                </p>
+                <div class="space-y-1.5 text-xs text-slate-300 font-medium py-3 border-y border-white/5">
+                  <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-aura-400"></i> এসি বাস / প্রাইভেট ট্রান্সপোর্ট</div>
+                  <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-aura-400"></i> প্রিমিয়াম ভিউ ব্যালকনি রিসোর্ট</div>
+                  <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-aura-400"></i> আলুটিলা গুহা ও তারেং সাইটসিয়িং</div>
+                </div>
+              </div>
+            </div>
+            <div class="p-6 pt-0">
+              <div class="flex items-baseline justify-between mb-4">
+                <div>
+                  <span class="text-xs text-slate-400">শুরু মাত্র</span>
+                  <div class="text-2xl font-extrabold text-white">৳৬,৫০০ <span class="text-xs font-normal text-slate-400">/জনপ্রতি</span></div>
+                </div>
+                <span class="text-xs text-red-400 line-through">৳৮,০০০</span>
+              </div>
+              <button onclick="openBookingModal('সাজেক ভ্যালি প্রিমিয়াম মেঘ বিলাস', '৳৬,৫০০')" class="w-full py-3 rounded-xl bg-gradient-to-r from-aura-600 to-teal-600 hover:from-aura-500 hover:to-teal-500 font-bold text-xs text-white shadow-md transition-all">
+                বুকিং বা বিস্তারিত জানুন
+              </button>
+            </div>
+          </div>
+
+          <!-- Tour 2: Thailand (Asia) -->
+          <div class="tour-item asia glass-card rounded-3xl overflow-hidden flex flex-col justify-between group transition-all">
+            <div>
+              <div class="relative h-56 overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&w=600&q=80" alt="থাইল্যান্ড ব্যাংকক পাতায়া প্যাকেজ" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <div class="absolute top-4 left-4 bg-aura-900/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-aura-300 border border-aura-400/30">
+                  ৫ দিন / ৪ রাত
+                </div>
+                <div class="absolute top-4 right-4 bg-aura-gold text-slate-950 text-[11px] font-bold px-2.5 py-0.5 rounded-full">
+                  জনপ্রিয়
+                </div>
+              </div>
+              <div class="p-6">
+                <div class="flex items-center justify-between text-xs text-slate-400 mb-2">
+                  <span class="flex items-center gap-1"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-aura-400"></i> ব্যাংকক ও পাতায়া</span>
+                  <span class="flex items-center gap-1 text-aura-gold"><i data-lucide="star" class="w-3.5 h-3.5 fill-aura-gold"></i> ৪.৯ (৩১০+ রিভিউ)</span>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-2 group-hover:text-aura-300 transition-colors">
+                  এক্সক্লুসিভ থাইল্যান্ড ভ্যাকেশন প্যাকেজ
+                </h3>
+                <p class="text-slate-300 text-xs leading-relaxed mb-4">
+                  ৪-স্টার হোটেল স্টে, কোরাল আইল্যান্ড স্পিডবোট ট্যুর উইথ লাঞ্চ, চাও ফ্রায়া লাক্সারি ডিনার ক্রুজ ও সাফারি ওয়ার্ল্ড।
+                </p>
+                <div class="space-y-1.5 text-xs text-slate-300 font-medium py-3 border-y border-white/5">
+                  <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-aura-400"></i> থাই ই-ভিসা প্রসেসিং অ্যাসিস্ট্যান্স</div>
+                  <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-aura-400"></i> এয়ারপোর্ট পিক অ্যান্ড ড্রপ প্রাইভেট কার</div>
+                  <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-aura-400"></i> দৈনিক বুফে ব্রেকফাস্ট ও সাইটসিয়িং</div>
+                </div>
+              </div>
+            </div>
+            <div class="p-6 pt-0">
+              <div class="flex items-baseline justify-between mb-4">
+                <div>
+                  <span class="text-xs text-slate-400">শুরু মাত্র (এয়ারফেয়ার ব্যতীত)</span>
+                  <div class="text-2xl font-extrabold text-white">৳২৯,৯৯৯ <span class="text-xs font-normal text-slate-400">/জনপ্রতি</span></div>
+                </div>
+                <span class="text-xs text-red-400 line-through">৳৩৫,০০০</span>
+              </div>
+              <button onclick="openBookingModal('এক্সক্লুসিভ থাইল্যান্ড ভ্যাকেশন (৫ দিন/৪ রাত)', '৳২৯,৯৯৯')" class="w-full py-3 rounded-xl bg-gradient-to-r from-aura-600 to-teal-600 hover:from-aura-500 hover:to-teal-500 font-bold text-xs text-white shadow-md transition-all">
+                বুকিং বা বিস্তারিত জানুন
+              </button>
+            </div>
+          </div>
+
+          <!-- Tour 3: Bali, Indonesia (Asia) -->
+          <div class="tour-item asia glass-card rounded-3xl overflow-hidden flex flex-col justify-between group transition-all">
+            <div>
+              <div class="relative h-56 overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=600&q=80" alt="বালি রোমান্টিক হানিমুন" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <div class="absolute top-4 left-4 bg-aura-900/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-aura-300 border border-aura-400/30">
+                  ৫ দিন / ৪ রাত
+                </div>
+                <div class="absolute top-4 right-4 bg-pink-500 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full">
+                  হানিমুন স্পেশাল
+                </div>
+              </div>
+              <div class="p-6">
+                <div class="flex items-center justify-between text-xs text-slate-400 mb-2">
+                  <span class="flex items-center gap-1"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-aura-400"></i> বালি ও নুসা পেনিদা</span>
+                  <span class="flex items-center gap-1 text-aura-gold"><i data-lucide="star" class="w-3.5 h-3.5 fill-aura-gold"></i> ৫.০ (১৮০+ রিভিউ)</span>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-2 group-hover:text-aura-300 transition-colors">
+                  বালি ও নুসা পেনিদা ড্রিম হানিমুন
+                </h3>
+                <p class="text-slate-300 text-xs leading-relaxed mb-4">
+                  উবুদ প্রাইভেট পুল ভিলা, কেলিংকিং বিচ ডে ট্যুর, ফ্লোটিং ব্রেকফাস্ট ও তানা লট সানসেট টেম্পল ভিজিট।
+                </p>
+                <div class="space-y-1.5 text-xs text-slate-300 font-medium py-3 border-y border-white/5">
+                  <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-aura-400"></i> ইন্দোনেশিয়া অন-অ্যারাইভাল ভিসা সাপোর্ট</div>
+                  <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-aura-400"></i> স্পেশাল হানিমুন কেক ও ফ্লাওয়ার বাথ</div>
+                  <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-aura-400"></i> নুসা পেনিদা স্পিডবোট ও এসি কার</div>
+                </div>
+              </div>
+            </div>
+            <div class="p-6 pt-0">
+              <div class="flex items-baseline justify-between mb-4">
+                <div>
+                  <span class="text-xs text-slate-400">শুরু মাত্র (কাপল প্যাকেজ)</span>
+                  <div class="text-2xl font-extrabold text-white">৳৮৫,০০০ <span class="text-xs font-normal text-slate-400">/২ জন</span></div>
+                </div>
+                <span class="text-xs text-red-400 line-through">৳৯৫,০০০</span>
+              </div>
+              <button onclick="openBookingModal('বালি ও নুসা পেনিদা ড্রিম হানিমুন (২ জন)', '৳৮৫,০০০')" class="w-full py-3 rounded-xl bg-gradient-to-r from-aura-600 to-teal-600 hover:from-aura-500 hover:to-teal-500 font-bold text-xs text-white shadow-md transition-all">
+                বুকিং বা বিস্তারিত জানুন
+              </button>
+            </div>
+          </div>
+
+          <!-- Tour 4: Cox's Bazar (BD) -->
+          <div class="tour-item bd glass-card rounded-3xl overflow-hidden flex flex-col justify-between group transition-all">
+            <div>
+              <div class="relative h-56 overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80" alt="কক্সবাজার সমুদ্র বিলাস" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <div class="absolute top-4 left-4 bg-aura-900/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-aura-300 border border-aura-400/30">
+                  ৩ দিন / ২ রাত
+                </div>
+              </div>
+              <div class="p-6">
+                <div class="flex items-center justify-between text-xs text-slate-400 mb-2">
+                  <span class="flex items-center gap-1"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-aura-400"></i> কক্সবাজার ও ইনানী</span>
+                  <span class="flex items-center gap-1 text-aura-gold"><i data-lucide="star" class="w-3.5 h-3.5 fill-aura-gold"></i> ৪.৮ (২৩০+ রিভিউ)</span>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-2 group-hover:text-aura-300 transition-colors">
+                  কক্সবাজার ফাইভ স্টার সি-ভিউ হলিডে
+                </h3>
+                <p class="text-slate-300 text-xs leading-relaxed mb-4">
+                  সায়মান / ওশান প্যারাডাইস সি-ফেসিং রুম, মেরিন ড্রাইভ ড্রাইভ, মহেশখালী বোট রাইড ও হিমছড়ি ট্রিপ।
+                </p>
+                <div class="space-y-1.5 text-xs text-slate-300 font-medium py-3 border-y border-white/5">
+                  <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-aura-400"></i> ৫-স্টার সি-ভিউ লাক্সারি রুম</div>
+                  <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-aura-400"></i> ইনফিনিটি সুইমিং পুল এক্সেস</div>
+                  <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-aura-400"></i> মেরিন ড্রাইভ প্রাইভেট জিপ ট্যুর</div>
+                </div>
+              </div>
+            </div>
+            <div class="p-6 pt-0">
+              <div class="flex items-baseline justify-between mb-4">
+                <div>
+                  <span class="text-xs text-slate-400">শুরু মাত্র</span>
+                  <div class="text-2xl font-extrabold text-white">৳৮,৯৯৯ <span class="text-xs font-normal text-slate-400">/জনপ্রতি</span></div>
+                </div>
+                <span class="text-xs text-red-400 line-through">৳১১,৫০০</span>
+              </div>
+              <button onclick="openBookingModal('কক্সবাজার ফাইভ স্টার সি-ভিউ হলিডে', '৳৮,৯৯৯')" class="w-full py-3 rounded-xl bg-gradient-to-r from-aura-600 to-teal-600 hover:from-aura-500 hover:to-teal-500 font-bold text-xs text-white shadow-md transition-all">
+                বুকিং বা বিস্তারিত জানুন
+              </button>
+            </div>
+          </div>
+
+          <!-- Tour 5: Maldives (Asia) -->
+          <div class="tour-item asia glass-card rounded-3xl overflow-hidden flex flex-col justify-between group transition-all">
+            <div>
+              <div class="relative h-56 overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=600&q=80" alt="মালদ্বীপ ওয়াটার ভিলা" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <div class="absolute top-4 left-4 bg-aura-900/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-aura-300 border border-aura-400/30">
+                  ৪ দিন / ৩ রাত
+                </div>
+                <div class="absolute top-4 right-4 bg-aura-500 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full">
+                  লাক্সারি চয়েজ
+                </div>
+              </div>
+              <div class="p-6">
+                <div class="flex items-center justify-between text-xs text-slate-400 mb-2">
+                  <span class="flex items-center gap-1"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-aura-400"></i> মালদ্বীপ প্রাইভেট আইল্যান্ড</span>
+                  <span class="flex items-center gap-1 text-aura-gold"><i data-lucide="star" class="w-3.5 h-3.5 fill-aura-gold"></i> ৫.০ (৯৫+ রিভিউ)</span>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-2 group-hover:text-aura-300 transition-colors">
+                  মালদ্বীপ ওয়াটার ভিলা রয়্যাল এস্কেপ
+                </h3>
+                <p class="text-slate-300 text-xs leading-relaxed mb-4">
+                  অল-ইনক্লুসিভ লাক্সারি ওয়াটার ভিলা স্টে, স্পিডবোট ট্রান্সফার, স্নরকেলিং ট্রিপ এবং ক্যান্ডেললাইট সীফুড ডিনার।
+                </p>
+                <div class="space-y-1.5 text-xs text-slate-300 font-medium py-3 border-y border-white/5">
+                  <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-aura-400"></i> ফ্রি অন-অ্যারাইভাল ভিসা সাপোর্ট</div>
+                  <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-aura-400"></i> থ্রি মিলস অল ইনক্লুসিভ বুফে</div>
+                  <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-aura-400"></i> এয়ারপোর্ট টু রিসোর্ট স্পিডবোট</div>
+                </div>
+              </div>
+            </div>
+            <div class="p-6 pt-0">
+              <div class="flex items-baseline justify-between mb-4">
+                <div>
+                  <span class="text-xs text-slate-400">শুরু মাত্র (কাপল প্যাকেজ)</span>
+                  <div class="text-2xl font-extrabold text-white">৳১,৩৫,০০০ <span class="text-xs font-normal text-slate-400">/২ জন</span></div>
+                </div>
+                <span class="text-xs text-red-400 line-through">৳১,৬০,০০০</span>
+              </div>
+              <button onclick="openBookingModal('মালদ্বীপ ওয়াটার ভিলা রয়্যাল এস্কেপ', '৳১,৩৫,০০০')" class="w-full py-3 rounded-xl bg-gradient-to-r from-aura-600 to-teal-600 hover:from-aura-500 hover:to-teal-500 font-bold text-xs text-white shadow-md transition-all">
+                বুকিং বা বিস্তারিত জানুন
+              </button>
+            </div>
+          </div>
+
+          <!-- Tour 6: Vietnam (Asia) -->
+          <div class="tour-item asia glass-card rounded-3xl overflow-hidden flex flex-col justify-between group transition-all">
+            <div>
+              <div class="relative h-56 overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=600&q=80" alt="ভিয়েতনাম দা নাং গোল্ডেন ব্রিজ" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <div class="absolute top-4 left-4 bg-aura-900/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-aura-300 border border-aura-400/30">
+                  ৫ দিন / ৪ রাত
+                </div>
+              </div>
+              <div class="p-6">
+                <div class="flex items-center justify-between text-xs text-slate-400 mb-2">
+                  <span class="flex items-center gap-1"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-aura-400"></i> দা নাং, বা না হিলস ও হোই আন</span>
+                  <span class="flex items-center gap-1 text-aura-gold"><i data-lucide="star" class="w-3.5 h-3.5 fill-aura-gold"></i> ৪.৯ (১৪০+ রিভিউ)</span>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-2 group-hover:text-aura-300 transition-colors">
+                  মায়াবী ভিয়েতনাম ও গোল্ডেন ব্রিজ ট্যুর
+                </h3>
+                <p class="text-slate-300 text-xs leading-relaxed mb-4">
+                  বিখ্যাত গোল্ডেন হ্যান্ড ব্রিজ ক্যাবল কার, প্রাচীন লণ্ঠনের শহর হোই আন এবং মার্বেল মাউন্টেন অ্যাডভেঞ্চার।
+                </p>
+                <div class="space-y-1.5 text-xs text-slate-300 font-medium py-3 border-y border-white/5">
+                  <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-aura-400"></i> ই-ভিসা অ্যাপ্রুভাল লেটার সাপোর্ট</div>
+                  <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-aura-400"></i> বা না হিলস ক্যাবল কার টিকিট</div>
+                  <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-aura-400"></i> ইংলিশ স্পিকিং ট্যুর গাইড</div>
+                </div>
+              </div>
+            </div>
+            <div class="p-6 pt-0">
+              <div class="flex items-baseline justify-between mb-4">
+                <div>
+                  <span class="text-xs text-slate-400">শুরু মাত্র</span>
+                  <div class="text-2xl font-extrabold text-white">৳৩২,৫০০ <span class="text-xs font-normal text-slate-400">/জনপ্রতি</span></div>
+                </div>
+                <span class="text-xs text-red-400 line-through">৳৩৮,০০০</span>
+              </div>
+              <button onclick="openBookingModal('মায়াবী ভিয়েতনাম ও গোল্ডেন ব্রিজ ট্যুর', '৳৩২,৫০০')" class="w-full py-3 rounded-xl bg-gradient-to-r from-aura-600 to-teal-600 hover:from-aura-500 hover:to-teal-500 font-bold text-xs text-white shadow-md transition-all">
+                বুকিং বা বিস্তারিত জানুন
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- DETAILED DAY-BY-DAY ITINERARY SHOWCASE -->
+    <section id="itineraries" class="py-24 bg-aura-card/40 border-t border-white/5">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <span class="text-xs font-semibold text-aura-400 tracking-wider uppercase bg-aura-500/10 px-3 py-1 rounded-full border border-aura-500/20">
+            ট্যুর প্ল্যান ও শিডিউল
+          </span>
+          <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-white mt-3 mb-3">
+            পূর্ণাঙ্গ দিনভিত্তিক ভ্রমণ পরিকল্পনা
+          </h2>
+          <p class="text-slate-300 text-sm sm:text-base">
+            আমাদের প্রতিটি ট্যুরে থাকে সময়মতো পিকআপ, রিলাক্সড সাইটসিয়িং ও নিরাপদ ট্রান্সপোর্টের নিশ্চয়তা।
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          
+          <!-- Itinerary 1: Thailand -->
+          <div class="glass-card p-6 sm:p-8 rounded-3xl">
+            <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-6">
+              <div>
+                <span class="text-xs font-bold text-aura-400 uppercase tracking-wider">সাউথ-ইস্ট এশিয়া ফ্ল্যাগশিপ</span>
+                <h3 class="text-2xl font-bold text-white mt-1">ব্যাংকক ও পাতায়া (৫ দিন / ৪ রাত)</h3>
+              </div>
+              <span class="px-3 py-1 bg-aura-500/20 border border-aura-500/30 rounded-xl text-xs font-bold text-aura-300">
+                আন্তর্জাতিক
+              </span>
+            </div>
+
+            <div class="space-y-6">
+              <div class="flex gap-4">
+                <div class="w-8 h-8 rounded-full bg-aura-500/20 text-aura-400 flex items-center justify-center font-bold text-xs shrink-0 border border-aura-400/30">১</div>
+                <div>
+                  <h4 class="text-sm font-bold text-white">দিন ১: ব্যাংকক আগমন ও পাতায়ায় স্থানান্তর</h4>
+                  <p class="text-xs text-slate-300 mt-1 leading-relaxed">সুভর্ণভূমি বিমানবন্দরে আমাদের প্রতিনিধি কর্তৃক অভ্যর্থনা। প্রাইভেট এসি গাড়িতে পাতায়া যাত্রা। হোটেলে চেক-ইন ও সন্ধ্যায় সৈকতে বিশ্রাম।</p>
+                </div>
+              </div>
+
+              <div class="flex gap-4">
+                <div class="w-8 h-8 rounded-full bg-aura-500/20 text-aura-400 flex items-center justify-center font-bold text-xs shrink-0 border border-aura-400/30">২</div>
+                <div>
+                  <h4 class="text-sm font-bold text-white">দিন ২: কোরাল আইল্যান্ড স্পিডবোট ট্যুর ও ওয়াটার স্পোর্টস</h4>
+                  <p class="text-xs text-slate-300 mt-1 leading-relaxed">সকালে স্পিডবোটে কোরাল আইল্যান্ড যাত্রা। প্যারাসেইলিং, আন্ডারওয়াটার সি-ওয়াকিং এবং দ্বীপে বুফে লাঞ্চ। সন্ধ্যায় আলকাজ়ার ক্যাবারে শো।</p>
+                </div>
+              </div>
+
+              <div class="flex gap-4">
+                <div class="w-8 h-8 rounded-full bg-aura-500/20 text-aura-400 flex items-center justify-center font-bold text-xs shrink-0 border border-aura-400/30">৩</div>
+                <div>
+                  <h4 class="text-sm font-bold text-white">দিন ৩: পাতায়া থেকে ব্যাংকক ও চাও ফ্রায়া লাক্সারি ক্রুজ</h4>
+                  <p class="text-xs text-slate-300 mt-1 leading-relaxed">ব্যাংককে ফোর-স্টার হোটেলে চেক-ইন। সন্ধ্যায় ক্রুজে চড়ে ব্যাংককের রাতের নয়নাভিরাম স্কাইলাইন দর্শনসহ লাইভ মিউজিক ও বুফে ডিনার।</p>
+                </div>
+              </div>
+
+              <div class="flex gap-4">
+                <div class="w-8 h-8 rounded-full bg-aura-500/20 text-aura-400 flex items-center justify-center font-bold text-xs shrink-0 border border-aura-400/30">৪</div>
+                <div>
+                  <h4 class="text-sm font-bold text-white">দিন ৪: সাফারি ওয়ার্ল্ড, মেরিন পার্ক ও শপিং</h4>
+                  <p class="text-xs text-slate-300 mt-1 leading-relaxed">ওপেন সাফারি ও ডলফিন শো উপভোগ। বিকেলে ব্যাংককের বিখ্যাত আইকনসিয়াম ও সেন্ট্রাল ওয়ার্ল্ডে শপিং।</p>
+                </div>
+              </div>
+
+              <div class="flex gap-4">
+                <div class="w-8 h-8 rounded-full bg-aura-500/20 text-aura-400 flex items-center justify-center font-bold text-xs shrink-0 border border-aura-400/30">৫</div>
+                <div>
+                  <h4 class="text-sm font-bold text-white">দিন ৫: বিদায় ব্যাংকক ও ঢাকায় প্রত্যাবর্তন</h4>
+                  <p class="text-xs text-slate-300 mt-1 leading-relaxed">সকালের ব্রেকফাস্ট শেষে এয়ারপোর্টে ড্রপ ও সুন্দর স্মৃতি নিয়ে ঢাকায় ফেরা।</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Itinerary 2: Sajek Valley -->
+          <div class="glass-card p-6 sm:p-8 rounded-3xl">
+            <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-6">
+              <div>
+                <span class="text-xs font-bold text-aura-400 uppercase tracking-wider">ঘরোয়া মেঘের অ্যাডভেঞ্চার</span>
+                <h3 class="text-2xl font-bold text-white mt-1">সাজেক ভ্যালি ও খাগড়াছড়ি (৩ দিন / ২ রাত)</h3>
+              </div>
+              <span class="px-3 py-1 bg-emerald-500/20 border border-emerald-500/30 rounded-xl text-xs font-bold text-emerald-300">
+                ডমেস্টিক
+              </span>
+            </div>
+
+            <div class="space-y-6">
+              <div class="flex gap-4">
+                <div class="w-8 h-8 rounded-full bg-aura-500/20 text-aura-400 flex items-center justify-center font-bold text-xs shrink-0 border border-aura-400/30">১</div>
+                <div>
+                  <h4 class="text-sm font-bold text-white">দিন ১: খাগড়াছড়ি থেকে চাঁদের গাড়িতে সাজেক ভ্যালি</h4>
+                  <p class="text-xs text-slate-300 mt-1 leading-relaxed">ভোরে খাগড়াছড়ি পৌঁছে ব্রেকফাস্ট। আর্মি এসকর্টে চাঁদের গাড়িতে পাহাড়ি আঁকাবাঁকা পথ বেয়ে সাজেক গমন। ব্যালকনি রিসোর্টে চেক-ইন ও বিকেলে হেলিপ্যাডে সূর্যাস্ত দর্শন।</p>
+                </div>
+              </div>
+
+              <div class="flex gap-4">
+                <div class="w-8 h-8 rounded-full bg-aura-500/20 text-aura-400 flex items-center justify-center font-bold text-xs shrink-0 border border-aura-400/30">২</div>
+                <div>
+                  <h4 class="text-sm font-bold text-white">দিন ২: কংলাক পাহাড় ট্র্যাকিং ও মেঘের ভেলা</h4>
+                  <p class="text-xs text-slate-300 mt-1 leading-relaxed">ভোরে সাজেকের সর্বোচ্চ চূড়া কংলাক পাহাড়ে মেঘের অপরূপ দৃশ্য অবগাহন। আদিবাসী গ্রামে ঐতিহ্যবাহী খাবারের স্বাদ গ্রহণ ও রাতে বারবিকিউ ডিনার।</p>
+                </div>
+              </div>
+
+              <div class="flex gap-4">
+                <div class="w-8 h-8 rounded-full bg-aura-500/20 text-aura-400 flex items-center justify-center font-bold text-xs shrink-0 border border-aura-400/30">৩</div>
+                <div>
+                  <h4 class="text-sm font-bold text-white">দিন ৩: আলুটিলা রহস্যময় গুহা, তারেং ও খাগড়াছড়ি</h4>
+                  <p class="text-xs text-slate-300 mt-1 leading-relaxed">সকালে সাজেক থেকে খাগড়াছড়ি প্রত্যাবর্তন। মশাল জ্বালিয়ে আলুটিলা গুহা ও ঝুলন্ত ব্রিজ পরিদর্শন। ডিনার শেষে ঢাকার উদ্দেশ্যে রওয়ানা।</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-8 p-4 rounded-2xl bg-white/5 border border-white/10 text-xs text-slate-300 flex items-center justify-between">
+              <span class="flex items-center gap-2"><i data-lucide="shield-check" class="w-4 h-4 text-emerald-400"></i> ২৪/৭ অন-ট্যুর গাইড ও মেডিকেল কিট সাপোর্ট</span>
+              <a href="#booking" class="font-bold text-aura-400 hover:underline">ইনকোয়ারি করুন &rarr;</a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE AURA VOYAGES -->
+    <section id="why-us" class="py-24 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <span class="text-xs font-semibold text-aura-400 tracking-wider uppercase bg-aura-500/10 px-3 py-1 rounded-full border border-aura-500/20">
+            নির্ভরযোগ্য সেবা
+          </span>
+          <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-white mt-3 mb-3">
+            কেন Aura Voyages আপনার সেরা পছন্দ?
+          </h2>
+          <p class="text-slate-300 text-sm sm:text-base">
+            আমরা কেবল ট্যুর বুক করি না, প্রতিটি যাত্রীকে উপহার দেই নিশ্চিন্ত ও ঝামেলাহীন প্রিমিয়াম আতিথেয়তা।
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          
+          <div class="glass-card p-6 rounded-3xl text-center">
+            <div class="w-12 h-12 rounded-2xl bg-aura-500/10 border border-aura-500/20 text-aura-400 flex items-center justify-center mx-auto mb-4">
+              <i data-lucide="badge-percent" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">স্বচ্ছ প্রাইসিং (No Hidden Cost)</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">কোনো লুকানো চার্জ নেই। বুকিংয়ের শুরুতেই প্রতিটি সেবার বিস্তারিত স্পষ্ট উল্লেখ থাকে।</p>
+          </div>
+
+          <div class="glass-card p-6 rounded-3xl text-center">
+            <div class="w-12 h-12 rounded-2xl bg-teal-500/10 border border-teal-500/20 text-teal-400 flex items-center justify-center mx-auto mb-4">
+              <i data-lucide="file-check" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">সহজ ভিসা প্রসেসিং</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">থাইল্যান্ড, ভিয়েতনাম, সিঙ্গাপুর বা মালয়েশিয়ার ভিসা ডকুমেন্টেশন নির্ভুলভাবে করে দেওয়া হয়।</p>
+          </div>
+
+          <div class="glass-card p-6 rounded-3xl text-center">
+            <div class="w-12 h-12 rounded-2xl bg-amber-500/10 border border-amber-500/20 text-amber-400 flex items-center justify-center mx-auto mb-4">
+              <i data-lucide="hotel" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">ভেরিফায়েড হোটেল ও রিসোর্ট</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">আমাদের টিম দ্বারা সরাসরি মান যাচাইকৃত সেরা ৩-স্টার, ৪-স্টার এবং ৫-স্টার হোটেল চয়েজ।</p>
+          </div>
+
+          <div class="glass-card p-6 rounded-3xl text-center">
+            <div class="w-12 h-12 rounded-2xl bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 flex items-center justify-center mx-auto mb-4">
+              <i data-lucide="headset" class="w-6 h-6"></i>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">২৪/৭ টেলিগ্রাম ও ফোন সাপোর্ট</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">ভ্রমণ চলাকালীন যেকোনো জরুরি প্রয়োজনে সার্বক্ষণিক কাস্টমার কেয়ার ও অন-গ্রাউন্ড গাইড।</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- DIRECT BOOKING & TELEGRAM INQUIRY FORM -->
+    <section id="booking" class="py-24 bg-aura-card/30 border-t border-white/5 relative">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="glass-card rounded-3xl p-8 sm:p-12 border border-aura-500/30 relative shadow-2xl">
+          <div class="text-center max-w-2xl mx-auto mb-10">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-aura-500/20 text-aura-300 text-xs font-semibold border border-aura-500/30 mb-3">
+              <i data-lucide="send" class="w-3.5 h-3.5"></i> ইনস্ট্যান্ট বুকিং বা কাস্টম কোটেশন
+            </div>
+            <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-white mb-3">
+              আপনার ভ্রমণের পরিকল্পনা শুরু করুন
+            </h2>
+            <p class="text-slate-300 text-xs sm:text-sm">
+              ফর্মটি পূরণ করুন অথবা সরাসরি আমাদের টেলিগ্রাম সাপোর্টে মেসেজ দিন। আমাদের ট্রাভেল এক্সপার্ট ৩০ মিনিটের মধ্যে যোগাযোগ করবেন।
+            </p>
+          </div>
+
+          <form id="travelBookingForm" onsubmit="handleBookingSubmit(event)" class="space-y-5">
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1">আপনার পূর্ণ নাম (Full Name) *</label>
+                <input type="text" id="custName" required placeholder="উদাঃ মোঃ তানভীর আহমেদ" class="w-full px-4 py-3 rounded-xl bg-slate-900/90 border border-white/10 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-aura-400">
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1">ফোন / হোয়াটসঅ্যাপ নম্বর *</label>
+                <input type="tel" id="custPhone" required placeholder="+880 17XX-XXXXXX" class="w-full px-4 py-3 rounded-xl bg-slate-900/90 border border-white/10 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-aura-400">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1">কাঙ্ক্ষিত গন্তব্য (Destination) *</label>
+                <select id="custDestination" required class="w-full px-4 py-3 rounded-xl bg-slate-900/90 border border-white/10 text-white text-sm focus:outline-none focus:border-aura-400">
+                  <option value="সাজেক ভ্যালি">সাজেক ভ্যালি (বাংলাদেশ)</option>
+                  <option value="কক্সবাজার">কক্সবাজার সমুদ্র সৈকত (বাংলাদেশ)</option>
+                  <option value="শ্রীমঙ্গল">শ্রীমঙ্গল ও সিলেট (বাংলাদেশ)</option>
+                  <option value="থাইল্যান্ড (ব্যাংকক ও পাতায়া)">থাইল্যান্ড (ব্যাংকক ও পাতায়া)</option>
+                  <option value="বালি ও নুসা পেনিদা">বালি ও নুসা পেনিদা (ইন্দোনেশিয়া)</option>
+                  <option value="মালদ্বীপ ওয়াটার ভিলা">মালদ্বীপ ওয়াটার ভিলা</option>
+                  <option value="ভিয়েতনাম (দা নাং ও হ্যানয়)">ভিয়েতনাম (দা নাং ও হ্যানয়)</option>
+                  <option value="কাস্টমাইজড প্যাকেজ">অন্যান্য / কাস্টমাইজড প্ল্যান</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1">ভ্রমণের সম্ভাব্য তারিখ *</label>
+                <input type="date" id="custDate" required class="w-full px-4 py-3 rounded-xl bg-slate-900/90 border border-white/10 text-white text-sm focus:outline-none focus:border-aura-400">
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1">ভ্রমণকারী সংখ্যা (Guests) *</label>
+                <select id="custGuests" class="w-full px-4 py-3 rounded-xl bg-slate-900/90 border border-white/10 text-white text-sm focus:outline-none focus:border-aura-400">
+                  <option value="১ জন (Solo)">১ জন (Solo)</option>
+                  <option value="২ জন (Couple)" selected>২ জন (Couple)</option>
+                  <option value="৩-৫ জন (Family / Small Group)">৩-৫ জন (Family)</option>
+                  <option value="৬+ জন (Group Tour)">৬+ জন (Group Tour)</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 mb-1">বিশেষ কোনো চাহিদা বা প্রশ্ন থাকলে লিখুন</label>
+              <textarea id="custNotes" rows="3" placeholder="যেমনঃ হানিমুন স্পেশাল ডেকোরেশন প্রয়োজন, এয়ার টিকিট সহ বাজেট চান কিনা ইত্যাদি..." class="w-full px-4 py-3 rounded-xl bg-slate-900/90 border border-white/10 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-aura-400"></textarea>
+            </div>
+
+            <button type="submit" id="bookingBtn" class="w-full py-4 rounded-xl font-bold text-sm text-white bg-gradient-to-r from-aura-500 via-teal-600 to-aura-600 hover:from-aura-400 hover:to-teal-500 shadow-xl shadow-aura-500/30 transition-all flex items-center justify-center gap-2">
+              <span id="bookingBtnText">বুকিং ইনকোয়ারি জমা দিন (Send Booking Request)</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+
+            <!-- Telegram Quick Direct Action -->
+            <div class="pt-4 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-300">
+              <span class="flex items-center gap-1.5"><i data-lucide="check-circle" class="w-4 h-4 text-emerald-400"></i> আপনার তথ্য সম্পূর্ণ নিরাপদ ও সুরক্ষিত থাকবে</span>
+              <a href="https://t.me/AuraVoyagesBot" target="_blank" class="text-aura-300 hover:text-white font-semibold flex items-center gap-1">
+                <span>সরাসরি টেলিগ্রামে চ্যাট করুন</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+
+            <div id="bookingSuccessBox" class="hidden p-4 rounded-2xl bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 text-xs font-medium text-center">
+              🎉 ধন্যবাদ! আপনার ট্রাভেল ইনকোয়ারি সফলভাবে গৃহীত হয়েছে। আমাদের ট্রাভেল কনসালট্যান্ট দ্রুত আপনার সাথে যোগাযোগ করবেন।
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FREQUENTLY ASKED QUESTIONS (FAQ) -->
+    <section id="faq" class="py-20 relative">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <span class="text-xs font-semibold text-aura-400 tracking-wider uppercase bg-aura-500/10 px-3 py-1 rounded-full border border-aura-500/20">
+            সাধারণ জিজ্ঞাসা
+          </span>
+          <h2 class="font-heading text-3xl font-extrabold text-white mt-2">
+            ট্যুর প্যাকেজ সম্পর্কিত প্রশ্নোত্তর
+          </h2>
+        </div>
+
+        <div class="space-y-4">
+          
+          <div class="glass-card rounded-2xl overflow-hidden">
+            <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between text-white font-semibold hover:text-aura-300 transition-colors">
+              <span>ট্যুর বুকিং নিশ্চিত করার নিয়ম ও পেমেন্ট প্রসেস কী?</span>
+              <i data-lucide="chevron-down" class="w-5 h-5 transition-transform duration-300"></i>
+            </button>
+            <div class="faq-desc hidden px-6 pb-5 text-xs text-slate-300 leading-relaxed border-t border-white/5 pt-3">
+              যেকোনো প্যাকেজ বুক করতে ২৫%-৫০% অগ্রিম প্রদান করে সিট কনফার্ম করতে হয়। বাকি অর্থ ভ্রমণের তারিখের ৩ দিন আগে বা যাত্রা শুরুর দিন পরিশোধযোগ্য। পেমেন্ট করা যাবে বিকাশ, নগদ, ব্যাংক ডিপোজিট বা কার্ডের মাধ্যমে।
+            </div>
+          </div>
+
+          <div class="glass-card rounded-2xl overflow-hidden">
+            <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between text-white font-semibold hover:text-aura-300 transition-colors">
+              <span>আন্তর্জাতিক ট্যুরের ক্ষেত্রে ভিসা প্রসেসিং আপনারা করে দেন?</span>
+              <i data-lucide="chevron-down" class="w-5 h-5 transition-transform duration-300"></i>
+            </button>
+            <div class="faq-desc hidden px-6 pb-5 text-xs text-slate-300 leading-relaxed border-t border-white/5 pt-3">
+              হ্যাঁ! থাইল্যান্ড, বালি (অন অ্যারাইভাল), ভিয়েতনাম ই-ভিসা, সিঙ্গাপুর ও মালয়েশিয়ার জন্য যাবতীয় ডকুমেন্টেশন, হোটেল ভাউচার ও ভিসা ফাইল রেডি করতে আমাদের স্পেশাল টিম সম্পূর্ণ সহযোগিতা প্রদান করে।
+            </div>
+          </div>
+
+          <div class="glass-card rounded-2xl overflow-hidden">
+            <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between text-white font-semibold hover:text-aura-300 transition-colors">
+              <span>প্যাকেজ কি আমাদের সুবিধামতো কাস্টমাইজ বা দিন বাড়ানো যাবে?</span>
+              <i data-lucide="chevron-down" class="w-5 h-5 transition-transform duration-300"></i>
+            </button>
+            <div class="faq-desc hidden px-6 pb-5 text-xs text-slate-300 leading-relaxed border-t border-white/5 pt-3">
+              অবশ্যই। আপনি চাইলে যেকোনো প্যাকেজে দিনের সংখ্যা বাড়ানো/কমানো, পছন্দসই নির্দিষ্ট রিসোর্ট নির্বাচন বা আলাদা প্রাইভেট গাড়ির ব্যবস্থা কাস্টমাইজ করে নিতে পারেন।
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10 bg-aura-dark py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+        
+        <div class="md:col-span-1">
+          <a href="#" class="flex items-center gap-2 mb-3">
+            <div class="w-8 h-8 rounded-xl bg-aura-500/20 border border-aura-400/40 flex items-center justify-center text-aura-400">
+              <i data-lucide="compass" class="w-5 h-5"></i>
+            </div>
+            <span class="font-heading font-extrabold text-xl text-white">Aura<span class="text-aura-400">Voyages</span></span>
+          </a>
+          <p class="text-xs text-slate-400 leading-relaxed mb-4">
+            বাংলাদেশ ও দক্ষিণ-পূর্ব এশিয়ার নির্ভরযোগ্য ট্যুর অপারেটর। আপনার প্রতিটি পদক্ষেপ হোক নিরাপদ, রোমাঞ্চকর ও আনন্দময়।
+          </p>
+          <div class="text-xs text-slate-300 space-y-1.5">
+            <div class="flex items-center gap-2"><i data-lucide="phone" class="w-3.5 h-3.5 text-aura-400"></i> +880 1800-VOYAGE</div>
+            <div class="flex items-center gap-2"><i data-lucide="mail" class="w-3.5 h-3.5 text-aura-400"></i> booking@auravoyages.com</div>
+            <div class="flex items-center gap-2"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-aura-400"></i> গুলশান-১, ঢাকা, বাংলাদেশ</div>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold text-white uppercase tracking-wider mb-3">জনপ্রিয় গন্তব্য</h4>
+          <ul class="space-y-2 text-xs text-slate-400">
+            <li><a href="#packages" class="hover:text-white">সাজেক ভ্যালি মেঘের রাজ্য</a></li>
+            <li><a href="#packages" class="hover:text-white">কক্সবাজার ৫-স্টার সি ভিউ</a></li>
+            <li><a href="#packages" class="hover:text-white">ব্যাংকক ও পাতায়া হলিডে</a></li>
+            <li><a href="#packages" class="hover:text-white">বালি ও নুসা পেনিদা হানিমুন</a></li>
+            <li><a href="#packages" class="hover:text-white">মালদ্বীপ ওয়াটার ভিলা</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold text-white uppercase tracking-wider mb-3">গুরুত্বপূর্ণ লিংক</h4>
+          <ul class="space-y-2 text-xs text-slate-400">
+            <li><a href="#destinations" class="hover:text-white">গন্তব্য তালিকা</a></li>
+            <li><a href="#itineraries" class="hover:text-white">ভ্রমণ শিডিউল</a></li>
+            <li><a href="#why-us" class="hover:text-white">আমাদের বিশেষত্ব</a></li>
+            <li><a href="#faq" class="hover:text-white">প্রশ্নোত্তর (FAQ)</a></li>
+            <li><a href="https://t.me/AuraVoyagesBot" target="_blank" class="hover:text-white">টেলিগ্রাম সাপোর্ট বট</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold text-white uppercase tracking-wider mb-3">পেমেন্ট মেথড</h4>
+          <div class="glass-card p-4 rounded-2xl space-y-2 text-xs text-slate-300">
+            <div class="flex items-center gap-2">
+              <i data-lucide="credit-card" class="w-4 h-4 text-aura-400"></i>
+              <span>বিকাশ, নগদ, রকেট ও ভিসা/মাস্টারকার্ড সাপোর্টেড</span>
+            </div>
+            <div class="pt-2 border-t border-white/5 text-[11px] text-slate-400">
+              ১০% ডাউন পেমেন্টে আর্লি বার্ড সিট রিজার্ভেশন সুবিধা।
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <div>&copy; 2026 Aura Voyages Ltd. All Rights Reserved.</div>
+        <div class="flex items-center gap-6">
+          <a href="#" class="hover:text-slate-400">প্রাইভেসি পলিসি</a>
+          <a href="#" class="hover:text-slate-400">টার্মস অ্যান্ড কন্ডিশন</a>
+          <a href="#" class="hover:text-slate-400">রিফান্ড পলিসি</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL: QUICK BOOKING MODAL -->
+  <div id="bookingModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden flex items-center justify-center p-4">
+    <div class="bg-aura-card border border-aura-500/30 rounded-3xl max-w-lg w-full p-6 sm:p-8 relative shadow-2xl">
+      <button onclick="closeBookingModal()" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-slate-400 hover:text-white">
+        <i data-lucide="x" class="w-4 h-4"></i>
+      </button>
+
+      <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-aura-500/10 text-aura-400 text-xs font-semibold mb-3">
+        <i data-lucide="ticket" class="w-3.5 h-3.5"></i> ইনস্ট্যান্ট বুকিং কনফার্মেশন
+      </div>
+      <h3 id="modalPackageTitle" class="text-2xl font-bold text-white mb-1">প্যাকেজ নাম</h3>
+      <div id="modalPackagePrice" class="text-aura-400 font-extrabold text-lg mb-4">৳০,০০০</div>
+
+      <form onsubmit="handleModalSubmit(event)" class="space-y-3">
+        <div>
+          <label class="block text-xs text-slate-300 mb-1">আপনার নাম *</label>
+          <input type="text" required id="modalName" placeholder="মোঃ তানভীর আহমেদ" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-aura-400">
+        </div>
+        <div>
+          <label class="block text-xs text-slate-300 mb-1">হোয়াটসঅ্যাপ / ফোন নম্বর *</label>
+          <input type="tel" required id="modalPhone" placeholder="+880 17XX-XXXXXX" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-aura-400">
+        </div>
+        <div>
+          <label class="block text-xs text-slate-300 mb-1">ভ্রমণের তারিখ *</label>
+          <input type="date" required id="modalDate" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-white text-sm focus:outline-none focus:border-aura-400">
+        </div>
+        <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-aura-500 to-teal-600 font-bold text-xs text-white shadow-lg mt-2 hover:from-aura-400 hover:to-teal-500 transition-all">
+          বুকিং রিকোয়েস্ট পাঠান
+        </button>
+      </form>
+      <div id="modalSuccess" class="hidden text-xs text-emerald-400 text-center font-medium mt-3">
+        ✨ আপনার রিকোয়েস্ট গৃহীত হয়েছে! প্রতিনিধি শীঘ্রই যোগাযোগ করবেন।
+      </div>
+    </div>
+  </div>
+
+  <script>
+    lucide.createIcons();
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.toggle('hidden');
+    }
+
+    function filterTours(category) {
+      const tabs = document.querySelectorAll('.tour-tab');
+      tabs.forEach(t => {
+        t.classList.remove('active', 'bg-aura-600', 'text-white');
+        t.classList.add('text-slate-300');
+      });
+      event.target.classList.add('active', 'bg-aura-600', 'text-white');
+      event.target.classList.remove('text-slate-300');
+
+      const items = document.querySelectorAll('.tour-item');
+      items.forEach(item => {
+        if (category === 'all' || item.classList.contains(category)) {
+          item.style.display = 'flex';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    }
+
+    function openBookingModal(title, price) {
+      document.getElementById('modalPackageTitle').innerText = title;
+      document.getElementById('modalPackagePrice').innerText = 'মূল্য: ' + price;
+      document.getElementById('bookingModal').classList.remove('hidden');
+    }
+
+    function closeBookingModal() {
+      document.getElementById('bookingModal').classList.add('hidden');
+      document.getElementById('modalSuccess').classList.add('hidden');
+    }
+
+    function toggleFaq(btn) {
+      const desc = btn.nextElementSibling;
+      const icon = btn.querySelector('i');
+      const isHidden = desc.classList.contains('hidden');
+
+      document.querySelectorAll('.faq-desc').forEach(d => d.classList.add('hidden'));
+      document.querySelectorAll('#faq button i').forEach(i => i.style.transform = 'rotate(0deg)');
+
+      if (isHidden) {
+        desc.classList.remove('hidden');
+        if (icon) icon.style.transform = 'rotate(180deg)';
+      }
+    }
+
+    function handleQuickSearch(e) {
+      e.preventDefault();
+      const dest = document.getElementById('searchDestination').value;
+      const targetSec = document.getElementById('packages');
+      targetSec.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function handleBookingSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('custName').value;
+      const phone = document.getElementById('custPhone').value;
+      const dest = document.getElementById('custDestination').value;
+      const date = document.getElementById('custDate').value;
+      const guests = document.getElementById('custGuests').value;
+      const notes = document.getElementById('custNotes').value;
+
+      const btn = document.getElementById('bookingBtn');
+      const btnText = document.getElementById('bookingBtnText');
+      btnText.innerText = "রিকোয়েস্ট প্রসেস হচ্ছে...";
+      btn.disabled = true;
+
+      setTimeout(() => {
+        btnText.innerText = "বুকিং রিকোয়েস্ট পাঠানো হয়েছে ✓";
+        document.getElementById('bookingSuccessBox').classList.remove('hidden');
+        confetti({ particleCount: 90, spread: 65, origin: { y: 0.6 } });
+        
+        setTimeout(() => {
+          document.getElementById('travelBookingForm').reset();
+          btn.disabled = false;
+          btnText.innerText = "বুকিং ইনকোয়ারি জমা দিন (Send Booking Request)";
+        }, 5000);
+      }, 1200);
+    }
+
+    function handleModalSubmit(e) {
+      e.preventDefault();
+      document.getElementById('modalSuccess').classList.remove('hidden');
+      confetti({ particleCount: 70, spread: 60, origin: { y: 0.6 } });
+      setTimeout(() => {
+        closeBookingModal();
+      }, 2500);
+    }
+  </script>
+</body>
+</html>
